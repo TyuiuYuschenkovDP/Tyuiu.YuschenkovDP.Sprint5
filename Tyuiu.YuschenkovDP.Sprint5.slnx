@@ -1,7 +1,7 @@
 <Solution>
   <Folder Name="/Task0/">
-    <Project Path="Tyuiu.YuschenkovDP.Sprint5.Yask0.V24.Lib/Tyuiu.YuschenkovDP.Sprint5.Yask0.V24.Lib.csproj" />
-    <Project Path="Tyuiu.YuschenkovDP.Sprint5.Yask0.V24.Test/Tyuiu.YuschenkovDP.Sprint5.Yask0.V24.Test.csproj" />
-    <Project Path="Tyuiu.YuschenkovDP.Sprint5.Yask0.V24/Tyuiu.YuschenkovDP.Sprint5.Yask0.V24.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint5.Task0.V24.Lib/Tyuiu.YuschenkovDP.Sprint5.Task0.V24.Lib.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint5.Task0.V24.Test/Tyuiu.YuschenkovDP.Sprint5.Task0.V24.Test.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint5.Task0.V24/Tyuiu.YuschenkovDP.Sprint5.Task0.V24.csproj" />
   </Folder>
 </Solution>
