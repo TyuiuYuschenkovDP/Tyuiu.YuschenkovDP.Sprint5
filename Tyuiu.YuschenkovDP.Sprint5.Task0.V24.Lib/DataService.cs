@@ -1,6 +1,5 @@
 ﻿using tyuiu.cources.programming.interfaces.Sprint5;
 
-
     namespace Tyuiu.YuschenkovDP.Sprint5.Task0.V24.Lib
     {
         public class DataService : ISprint5Task0V24
