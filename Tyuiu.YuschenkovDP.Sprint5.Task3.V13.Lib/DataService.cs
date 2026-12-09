@@ -13,7 +13,7 @@ namespace Tyuiu.YuschenkovDP.Sprint5.Task3.V13.Lib
         {
             string path = Path.Combine(Path.GetTempPath(), "OutPutFileTask3.bin");
 
-            double y = Math.Round((3 * Math.Pow(x, 4) + 1) / (Math.Pow(x, 3)), 3);
+            double y = Math.Round((x/ (Math.Pow(x,3) + 2)), 3);
 
             using (BinaryWriter writer = new BinaryWriter(File.Open(path, FileMode.OpenOrCreate), Encoding.UTF8))
             {

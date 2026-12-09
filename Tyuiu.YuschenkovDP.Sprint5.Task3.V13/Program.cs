@@ -25,7 +25,7 @@ namespace Tyuiu.YuschenkovDP.Sprint5.Task3.V13
             Console.WriteLine("***************************************************************************");
 
             int x = 3;
-            Console.WriteLine($"X = {x}");
+            Console.WriteLine("x = 3");
 
             string path = ds.SaveToFileTextData(x);
 
