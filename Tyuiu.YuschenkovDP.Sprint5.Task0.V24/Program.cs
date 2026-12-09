@@ -6,32 +6,36 @@ namespace Tyuiu.YuschenkovDP.Sprint5.Task0.V24
     {
         static void Main(string[] args)
         {
-            Console.Title = "Спринт #5 | Выполнила: Ромашкина П. Б. | АСОиУб-26-1";
+            DataService ds = new DataService();
+
+            Console.Title = "Спринт #5 | Выполнил: Ющенков Д. П. | АСОИУб-24-1"; 
             Console.WriteLine("***************************************************************************");
-            Console.WriteLine("* Спринт # 5                                                              *");
+            Console.WriteLine("* Спринт #5                                                               *");
             Console.WriteLine("* Тема: Класс File. Запись данных в текстовый файл                        *");
             Console.WriteLine("* Задание #0                                                              *");
             Console.WriteLine("* Вариант #24                                                             *");
-            Console.WriteLine("* Выполнила: Ющенков Д. П. | АСОиУб-26-1                                  *");
+            Console.WriteLine("* Выполнил: Ющенков Д. П. | АСОИУб-24-1                                   *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
-            Console.WriteLine("* Дан выражение вычислить его значение при x = 3, результат сохранить в   *");
-            Console.WriteLine("* текстовый файл OutPutFileTask0.txt и вывести на консоль. Округлить до   *");
-            Console.WriteLine("* трёх знаков после запятой.                                              *");
-            Console.WriteLine("*                                                                         *");
+            Console.WriteLine("* Дано выражение вычислить его значение при x = 3, результат сохранить    *");
+            Console.WriteLine("* в текстовый файл OutPutFileTask0.txt и вывести на консоль.              *");
+            Console.WriteLine("* Округлить до трёх знаков после запятой.                                 *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
             Console.WriteLine("***************************************************************************");
+
             int x = 3;
-            DataService ds = new DataService();
+            Console.WriteLine("x = " + x);
 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
-            string filePath = ds.SaveToFileTextData(x);
-            string result = File.ReadAllText(filePath);
 
-            Console.WriteLine(result);
+            string res = ds.SaveToFileTextData(x);
+
+            Console.WriteLine("Файл: " + res);
+            Console.WriteLine("Создан!");
+            Console.WriteLine("Значение выражения: " + File.ReadAllText(res));
             Console.ReadKey();
         }
     }
