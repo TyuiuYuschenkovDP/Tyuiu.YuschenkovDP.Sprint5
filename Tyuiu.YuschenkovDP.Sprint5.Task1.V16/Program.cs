@@ -10,13 +10,13 @@ namespace Tyuiu.YuschenkovDP.Sprint5.Task1.V16
         {
             DataService ds = new DataService();
 
-            Console.Title = "Спринт #5 | Выполнил: Ющенков Д. П. | АСОИУб-24-1"; // поправь ФИО/группу при необходимости
+            Console.Title = "Спринт #5 | Выполнил: Ющенков Д. П. | ПКТб-26-1"; 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #5                                                               *");
             Console.WriteLine("* Тема: Класс File. Запись набора данных в текстовый файл                 *");
             Console.WriteLine("* Задание #1                                                              *");
             Console.WriteLine("* Вариант #16                                                             *");
-            Console.WriteLine("* Выполнил: Ющенков Д. П. | АСОИУб-24-1                                   *");
+            Console.WriteLine("* Выполнил: Ющенков Д. П. | ПКТб-26-1                                     *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Дана функция F(x) = sin(x) + 2x/3 - cos(x)*4x на диапазоне [-5; 5]     *");

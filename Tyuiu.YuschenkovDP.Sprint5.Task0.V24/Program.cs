@@ -8,13 +8,13 @@ namespace Tyuiu.YuschenkovDP.Sprint5.Task0.V24
         {
             DataService ds = new DataService();
 
-            Console.Title = "Спринт #5 | Выполнил: Ющенков Д. П. | АСОИУб-24-1"; 
+            Console.Title = "Спринт #5 | Выполнил: Ющенков Д. П. | ПКТб-26-1"; 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #5                                                               *");
             Console.WriteLine("* Тема: Класс File. Запись данных в текстовый файл                        *");
             Console.WriteLine("* Задание #0                                                              *");
             Console.WriteLine("* Вариант #24                                                             *");
-            Console.WriteLine("* Выполнил: Ющенков Д. П. | АСОИУб-24-1                                   *");
+            Console.WriteLine("* Выполнил: Ющенков Д. П. | ПКТб-26-1                                     *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Дано выражение вычислить его значение при x = 3, результат сохранить    *");
