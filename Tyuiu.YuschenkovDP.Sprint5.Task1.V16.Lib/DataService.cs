@@ -33,11 +33,11 @@ namespace Tyuiu.YuschenkovDP.Sprint5.Task1.V16.Lib
 
                 if (x == stopValue)
                 {
-                    sb.Append(y.ToString());
+                    sb.Append(y.ToString("F2"));
                 }
                 else
                 {
-                    sb.AppendLine(y.ToString());
+                    sb.AppendLine(y.ToString("F2"));
                 }
             }
 
