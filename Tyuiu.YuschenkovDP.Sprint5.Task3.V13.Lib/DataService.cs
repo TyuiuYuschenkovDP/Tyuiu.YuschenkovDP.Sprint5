@@ -13,17 +13,14 @@ namespace Tyuiu.YuschenkovDP.Sprint5.Task3.V13.Lib
         {
             string path = Path.Combine(Path.GetTempPath(), "OutPutFileTask3.bin");
 
+            double y = Math.Round((3 * Math.Pow(x, 4) + 1) / (Math.Pow(x, 3)), 3);
 
-            double res = (7 * Math.Pow(x, 3) + 2 * Math.Pow(x, 2));
-
-            res = Math.Round(res, 3);
-
-            using (BinaryWriter writer = new BinaryWriter(File.Open(path, FileMode.Create), Encoding.UTF8))
+            using (BinaryWriter writer = new BinaryWriter(File.Open(path, FileMode.OpenOrCreate), Encoding.UTF8))
             {
-                writer.Write(res);
+                writer.Write(BitConverter.GetBytes(y));
             }
-
             return path;
-        }
+        
+    }
     }
 }

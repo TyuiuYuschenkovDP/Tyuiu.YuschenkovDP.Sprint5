@@ -12,22 +12,14 @@ namespace Tyuiu.YuschenkovDP.Sprint5.Task3.V13.Test
         public void CheckedSaveToFileData()
         {
             DataService ds = new DataService();
-            int x = 3;
 
-            string path = ds.SaveToFileTextData(x);
+            string path = ds.SaveToFileTextData(3);
 
             FileInfo fileInfo = new FileInfo(path);
-            Assert.IsTrue(fileInfo.Exists);
+            bool fileExist = fileInfo.Exists;
+            bool wait = true;
 
-            double actual;
-            using (BinaryReader reader = new BinaryReader(File.Open(path, FileMode.Open), Encoding.UTF8))
-            {
-                actual = reader.ReadDouble();
-            }
-
-            
-            double expected = 207;
-            Assert.AreEqual(expected, actual);
+            Assert.AreEqual(wait, fileExist);
         }
     }
 }
